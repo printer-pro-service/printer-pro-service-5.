@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b4c80">
+  <meta name="description" content="Printer Pro Service: صيانة الطابعات والحواسيب المكتبية في سطيف والجزائر العاصمة. اتصل أو اطلب تدخلاً عبر واتساب.">
+  <title>Printer Pro Service | صيانة الطابعات والحواسيب</title>
+  <style>
+    :root{--navy:#103b61;--blue:#0878c9;--sky:#eaf5ff;--ink:#172b3d;--muted:#63788b;--line:#dce7f0;--white:#fff;--green:#15945b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:#f7fbff;line-height:1.75}
+    a{color:inherit;text-decoration:none} button,input,select,textarea{font:inherit}
+    .top{background:var(--navy);color:#fff;text-align:center;padding:7px 14px;font-size:13px}
+    header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{max-width:1120px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy);letter-spacing:.2px}
+    .logo{width:43px;height:43px;border-radius:13px;background:linear-gradient(145deg,#0878c9,#103b61);display:grid;place-items:center;color:white;font-size:23px;box-shadow:0 7px 18px #0878c933}
+    .links{display:flex;align-items:center;gap:20px;font-size:14px;color:#36536b}
+    .nav-actions{display:flex;align-items:center;gap:8px}
+    .lang{border:1px solid var(--line);background:white;padding:8px 11px;border-radius:10px;cursor:pointer;font-weight:700}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border:0;border-radius:12px;background:var(--blue);color:white;font-weight:700;cursor:pointer;box-shadow:0 8px 20px #0878c922}
+    .btn.alt{background:#fff;color:var(--navy);border:1px solid var(--line);box-shadow:none}
+    .btn.green{background:var(--green)}
+    .hero{background:radial-gradient(circle at 15% 15%,#d8edff 0,transparent 36%),linear-gradient(120deg,#f7fbff,#eaf5ff);overflow:hidden}
+    .hero-inner{max-width:1120px;margin:auto;padding:76px 20px 68px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:34px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:700;font-size:14px;background:#fff;padding:7px 12px;border-radius:30px;border:1px solid #d8eafa}
+    h1{font-size:clamp(34px,5vw,58px);line-height:1.25;color:var(--navy);margin:18px 0}
+    h1 span{color:var(--blue)} .lead{color:var(--muted);font-size:18px;max-width:650px}
+    .hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+    .hero-art{min-height:290px;border-radius:30px;background:linear-gradient(145deg,#0c4d7e,#0878c9);display:grid;place-items:center;position:relative;box-shadow:0 24px 55px #0c4d7e2b}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff35;border-radius:50%;width:230px;height:230px}
+    .hero-art:after{width:290px;height:290px}
+    .printer{font-size:118px;filter:drop-shadow(0 12px 12px #002b4a66);z-index:1}
+    .art-tag{position:absolute;bottom:22px;right:22px;background:#fff;color:var(--navy);border-radius:12px;padding:9px 13px;font-weight:700;z-index:2}
+    section{max-width:1120px;margin:auto;padding:68px 20px}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 34px}
+    h2{font-size:32px;color:var(--navy);margin:0 0 8px}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 26px #123b5b08}
+    .ico{width:49px;height:49px;border-radius:14px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:14px}
+    .card h3{margin:0 0 7px;color:var(--navy);font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .step{padding:18px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+    .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;margin-bottom:8px}
+    .contact-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px;align-items:start}
+    .contact-panel{background:var(--navy);color:#fff;border-radius:22px;padding:27px}
+    .contact-panel h3{font-size:24px;margin:0 0 10px}.contact-panel p{color:#d4e5f3}
+    .contact-line{display:flex;gap:12px;align-items:center;margin:18px 0;color:#fff}
+    .contact-panel .btn{width:100%;margin-top:8px}
+    form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}
+    label{font-size:13px;font-weight:700;color:#36536b}
+    input,select,textarea{width:100%;border:1px solid #d8e3ec;border-radius:10px;padding:12px;background:#fbfdff;color:var(--ink);outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #0878c91a}
+    textarea{min-height:105px;resize:vertical}
+    .form-note{grid-column:1/-1;color:var(--muted);font-size:12px;margin:0}
+    form .btn{grid-column:1/-1}
+    footer{background:#0b2d49;color:#d4e5f3;text-align:center;padding:25px 15px;font-size:13px}
+    .float-wa{position:fixed;bottom:18px;left:18px;z-index:20;background:var(--green);color:white;border-radius:50px;padding:13px 18px;font-weight:800;box-shadow:0 10px 28px #003b2b44}
+    [dir="ltr"] .float-wa{left:auto;right:18px}
+    @media(max-width:800px){.links{display:none}.hero-inner{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:220px}.printer{font-size:90px}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.contact-wrap{grid-template-columns:1fr}section{padding:48px 16px}form{grid-template-columns:1fr}.field.full,.form-note,form .btn{grid-column:1}}
+  </style>
+</head>
+<body>
+  <div class="top" data-ar="صيانة الطابعات والحواسيب المكتبية في سطيف والجزائر العاصمة" data-fr="Maintenance d’imprimantes et d’ordinateurs de bureau à Sétif et Alger">صيانة الطابعات والحواسيب المكتبية في سطيف والجزائر العاصمة</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><span class="logo">▣</span><span>PRINTER PRO<br><small>SERVICE</small></span></a>
+      <nav class="links"><a href="#services" data-ar="الخدمات" data-fr="Services">الخدمات</a><a href="#how" data-ar="طريقة العمل" data-fr="Comment ça marche">طريقة العمل</a><a href="#contact" data-ar="طلب الصيانة" data-fr="Demande">طلب الصيانة</a></nav>
+      <div class="nav-actions"><button class="lang" id="langBtn" type="button">FR</button><a class="btn" href="tel:+213698997499" data-ar="اتصل الآن" data-fr="Appeler">اتصل الآن</a></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow" data-ar="● خدمة صيانة باحترافية" data-fr="● Service de maintenance professionnel">● خدمة صيانة باحترافية</div>
+          <h1 data-ar="صيانة الطابعات<br><span>والحواسيب في سطيف.</span>" data-fr="Maintenance d’imprimantes<br><span>et d’ordinateurs à Sétif.</span>">صيانة الطابعات<br><span>والحواسيب في سطيف.</span></h1>
+          <p class="lead" data-ar="تشخيص وصيانة الطابعات والحواسيب المكتبية، مع إمكانية التدخل لدى الزبون في مكان العمل أو المنزل حسب الاتفاق." data-fr="Diagnostic et maintenance des imprimantes et ordinateurs de bureau. Intervention chez le client, au bureau ou à domicile, selon accord.">تشخيص وصيانة الطابعات والحواسيب المكتبية، مع إمكانية التدخل لدى الزبون في مكان العمل أو المنزل حسب الاتفاق.</p>
+          <div class="hero-buttons"><a class="btn" href="#contact" data-ar="اطلب خدمة الصيانة ←" data-fr="Demander une intervention →">اطلب خدمة الصيانة ←</a><a class="btn alt" href="https://wa.me/213698997499" target="_blank" rel="noopener" data-ar="تواصل عبر واتساب" data-fr="Contacter sur WhatsApp">تواصل عبر واتساب</a></div>
+        </div>
+        <div class="hero-art"><div class="printer">🖨️</div><div class="art-tag" data-ar="HP · Canon · Epson" data-fr="HP · Canon · Epson">HP · Canon · Epson</div></div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="section-head"><h2 data-ar="خدماتنا" data-fr="Nos services">خدماتنا</h2><p data-ar="حلول عملية لصيانة الأجهزة المكتبية وإعادتها إلى العمل." data-fr="Des solutions pratiques pour remettre vos équipements de bureau en service.">حلول عملية لصيانة الأجهزة المكتبية وإعادتها إلى العمل.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">🖨️</div><h3 data-ar="صيانة الطابعات" data-fr="Maintenance d’imprimantes">صيانة الطابعات</h3><p data-ar="تنظيف وصيانة طابعات الليزر، تشخيص الأعطال، ومعالجة مشاكل السحب والطباعة." data-fr="Nettoyage et maintenance des imprimantes laser, diagnostic et résolution des problèmes d’entraînement et d’impression.">تنظيف وصيانة طابعات الليزر، تشخيص الأعطال، ومعالجة مشاكل السحب والطباعة.</p></article>
+        <article class="card"><div class="ico">🧰</div><h3 data-ar="قطع الغيار والملحقات" data-fr="Pièces et consommables">قطع الغيار والملحقات</h3><p data-ar="استبدال القطع والمواد الاستهلاكية عند الحاجة وبعد تشخيص العطل." data-fr="Remplacement des pièces et consommables lorsque nécessaire, après diagnostic.">استبدال القطع والمواد الاستهلاكية عند الحاجة وبعد تشخيص العطل.</p></article>
+        <article class="card"><div class="ico">💻</div><h3 data-ar="صيانة الحواسيب المكتبية" data-fr="Maintenance PC de bureau">صيانة الحواسيب المكتبية</h3><p data-ar="تنصيب النظام والبرامج، معالجة مشاكل الإقلاع والفيروسات، وترقية RAM وSSD." data-fr="Installation du système et des logiciels, résolution des problèmes de démarrage et de virus, mise à niveau RAM et SSD.">تنصيب النظام والبرامج، معالجة مشاكل الإقلاع والفيروسات، وترقية RAM وSSD.</p></article>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="section-head"><h2 data-ar="كيف تطلب الخدمة؟" data-fr="Comment demander une intervention ?">كيف تطلب الخدمة؟</h2><p data-ar="ثلاث خطوات بسيطة لإرسال طلبك." data-fr="Trois étapes simples pour envoyer votre demande.">ثلاث خطوات بسيطة لإرسال طلبك.</p></div>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><h3 data-ar="أرسل تفاصيل العطل" data-fr="Décrivez la panne">أرسل تفاصيل العطل</h3><p data-ar="املأ الاستمارة بمعلوماتك ونوع الجهاز." data-fr="Remplissez le formulaire avec vos coordonnées et le type d’appareil.">املأ الاستمارة بمعلوماتك ونوع الجهاز.</p></div>
+        <div class="step"><span class="num">2</span><h3 data-ar="أرسل عبر واتساب" data-fr="Envoyez sur WhatsApp">أرسل عبر واتساب</h3><p data-ar="ستفتح رسالة جاهزة لتراجعها ثم ترسلها بنفسك." data-fr="Un message prérempli s’ouvrira ; vérifiez-le puis envoyez-le vous-même.">ستفتح رسالة جاهزة لتراجعها ثم ترسلها بنفسك.</p></div>
+        <div class="step"><span class="num">3</span><h3 data-ar="تأكيد التفاصيل" data-fr="Confirmation">تأكيد التفاصيل</h3><p data-ar="نتواصل معك لتأكيد إمكانية التدخل والموعد المناسب." data-fr="Nous vous contactons pour confirmer la possibilité et le rendez-vous.">نتواصل معك لتأكيد إمكانية التدخل والموعد المناسب.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-head"><h2 data-ar="اطلب صيانة جهازك" data-fr="Demandez une intervention">اطلب صيانة جهازك</h2><p data-ar="املأ المعلومات، ثم أرسل طلبك مباشرة عبر WhatsApp." data-fr="Remplissez les informations puis envoyez votre demande directement via WhatsApp.">املأ المعلومات، ثم أرسل طلبك مباشرة عبر WhatsApp.</p></div>
+      <div class="contact-wrap">
+        <aside class="contact-panel"><h3 data-ar="تواصل معنا" data-fr="Contactez-nous">تواصل معنا</h3><p data-ar="للاستفسار أو طلب الصيانة، اتصل بنا أو أرسل رسالة عبر واتساب." data-fr="Pour toute question ou demande de maintenance, appelez-nous ou envoyez un message WhatsApp.">للاستفسار أو طلب الصيانة، اتصل بنا أو أرسل رسالة عبر واتساب.</p>
+          <a class="contact-line" href="tel:+213698997499">☎ <b dir="ltr">0698997499</b></a>
+          <a class="contact-line" href="https://wa.me/213698997499" target="_blank" rel="noopener">◉ <b>WhatsApp</b></a>
+          <div class="contact-line">📍 <span data-ar="سطيف والجزائر العاصمة – التدخل حسب الاتفاق" data-fr="Sétif et Alger – intervention selon accord">سطيف والجزائر العاصمة – التدخل حسب الاتفاق</span></div>
+          <a class="btn green" href="https://wa.me/213698997499" target="_blank" rel="noopener" data-ar="ابدأ محادثة واتساب" data-fr="Démarrer une discussion WhatsApp">ابدأ محادثة واتساب</a>
+        </aside>
+        <form id="requestForm">
+          <div class="field"><label for="name" data-ar="الاسم الكامل *" data-fr="Nom complet *">الاسم الكامل *</label><input id="name" required autocomplete="name"></div>
+          <div class="field"><label for="phone" data-ar="رقم الهاتف *" data-fr="Téléphone *">رقم الهاتف *</label><input id="phone" required inputmode="tel" autocomplete="tel"></div>
+          <div class="field"><label for="city" data-ar="المدينة / الولاية *" data-fr="Ville / Wilaya *">المدينة / الولاية *</label><input id="city" required></div>
+          <div class="field"><label for="device" data-ar="نوع الجهاز *" data-fr="Type d’appareil *">نوع الجهاز *</label><select id="device" required><option value="" data-ar="اختر الجهاز" data-fr="Choisir">اختر الجهاز</option><option data-ar="طابعة ليزر" data-fr="Imprimante laser">طابعة ليزر</option><option data-ar="طابعة نافثة للحبر" data-fr="Imprimante jet d’encre">طابعة نافثة للحبر</option><option data-ar="حاسوب مكتبي" data-fr="Ordinateur de bureau">حاسوب مكتبي</option><option data-ar="أخرى" data-fr="Autre">أخرى</option></select></div>
+          <div class="field"><label for="model" data-ar="العلامة والطراز" data-fr="Marque et modèle">العلامة والطراز</label><input id="model" placeholder="HP LaserJet / Canon / Epson..."></div>
+          <div class="field"><label for="service" data-ar="الخدمة المطلوبة *" data-fr="Service demandé *">الخدمة المطلوبة *</label><select id="service" required><option value="" data-ar="اختر الخدمة" data-fr="Choisir un service">اختر الخدمة</option><option data-ar="تشخيص وإصلاح عطل" data-fr="Diagnostic et réparation">تشخيص وإصلاح عطل</option><option data-ar="تنظيف وصيانة دورية" data-fr="Nettoyage et entretien">تنظيف وصيانة دورية</option><option data-ar="تنصيب نظام وبرامج" data-fr="Installation système et logiciels">تنصيب نظام وبرامج</option><option data-ar="ترقية RAM أو SSD" data-fr="Mise à niveau RAM ou SSD">ترقية RAM أو SSD</option><option data-ar="أخرى" data-fr="Autre">أخرى</option></select></div>
+          <div class="field"><label for="date" data-ar="التاريخ المفضل (اختياري)" data-fr="Date souhaitée (facultatif)">التاريخ المفضل (اختياري)</label><input id="date" type="date"></div>
+          <div class="field"><label for="time" data-ar="الوقت المفضل (اختياري)" data-fr="Heure souhaitée (facultatif)">الوقت المفضل (اختياري)</label><input id="time" type="time"></div>
+          <div class="field full"><label for="problem" data-ar="اشرح المشكلة *" data-fr="Décrivez le problème *">اشرح المشكلة *</label><textarea id="problem" required></textarea></div>
+          <p class="form-note" data-ar="لن تُحفظ البيانات في الموقع. ستُجهّز رسالة واتساب لتراجعها وترسلها بنفسك. إرسال الطلب لا يعني تأكيد الموعد." data-fr="Les données ne sont pas enregistrées sur le site. Un message WhatsApp sera préparé pour vérification et envoi par vos soins. La demande ne confirme pas le rendez-vous.">لن تُحفظ البيانات في الموقع. ستُجهّز رسالة واتساب لتراجعها وترسلها بنفسك. إرسال الطلب لا يعني تأكيد الموعد.</p>
+          <button class="btn" type="submit" data-ar="إرسال الطلب عبر WhatsApp" data-fr="Envoyer via WhatsApp">إرسال الطلب عبر WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> PRINTER PRO SERVICE — <span data-ar="صيانة الطابعات والحواسيب المكتبية" data-fr="Maintenance d’imprimantes et d’ordinateurs de bureau">صيانة الطابعات والحواسيب المكتبية</span></footer>
+  <a class="float-wa" href="https://wa.me/213698997499" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+  let language = "ar";
+  const langBtn = document.getElementById("langBtn");
+  function setLanguage(lang){
+    language = lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("[data-ar][data-fr]").forEach(el => {
+      const value = el.dataset[lang];
+      if (value !== undefined) el.innerHTML = value;
+    });
+    langBtn.textContent = lang === "ar" ? "FR" : "عربي";
+    document.title = lang === "ar" ? "Printer Pro Service | صيانة الطابعات والحواسيب" : "Printer Pro Service | Maintenance informatique";
+  }
+  langBtn.addEventListener("click", () => setLanguage(language === "ar" ? "fr" : "ar"));
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("requestForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    const get = id => document.getElementById(id).value.trim();
+    const ar = language === "ar";
+    const fields = ar ? [
+      ["الاسم",get("name")],["الهاتف",get("phone")],["المدينة/الولاية",get("city")],
+      ["نوع الجهاز",get("device")],["العلامة والطراز",get("model")||"غير محدد"],
+      ["الخدمة",get("service")],["التاريخ المفضل",get("date")||"غير محدد"],
+      ["الوقت المفضل",get("time")||"غير محدد"],["وصف المشكلة",get("problem")]
+    ] : [
+      ["Nom",get("name")],["Téléphone",get("phone")],["Ville/Wilaya",get("city")],
+      ["Appareil",get("device")],["Marque et modèle",get("model")||"Non précisé"],
+      ["Service",get("service")],["Date souhaitée",get("date")||"Non précisée"],
+      ["Heure souhaitée",get("time")||"Non précisée"],["Problème",get("problem")]
+    ];
+    const heading = ar ? "طلب صيانة جديد - PRINTER PRO SERVICE" : "Nouvelle demande - PRINTER PRO SERVICE";
+    const message = heading + "\n\n" + fields.map(([k,v]) => k + ": " + v).join("\n");
+    window.open("https://wa.me/213698997499?text=" + encodeURIComponent(message), "_blank", "noopener");
+  });
+</script>
+</body>
+</html>
